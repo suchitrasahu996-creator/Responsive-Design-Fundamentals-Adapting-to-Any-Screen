@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+     .container{
+            width: 100%;
+            display: grid;
+            grid-template-columns: repeat(2,1fr);
+            gap: 10px;
+            justify-content: space-evenly;
+            align-items: center;
+
+        }
+        .container>div{
+            width: 80%;
+            border: 3px solid black;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .container>div>div:first-child>img{
+            width:100%;
+
+        }
+        .container>div>div:nth-child(2){
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .container>div>div:nth-child(2)>h4{
+            color: grey;
+        }
+        .container>div>div:nth-child(2)>h3,
+        .container>div>div:nth-child(2)>h4{
+            margin: 8px;
+        }
+        .container>div>div:last-child{
+            display: flex;
+            justify-content: center;
+
+        }
+        
+         .container>div>div:last-child>img{
+            width:50%;
+         }
+@media (min-width: 768px) {
+      .container{
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    
+    @media (min-width: 1100px) {
+      .container{
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div id="Vijay Shekhar Sharma">
+        <img
+          src="https://cdn.masaischool.com/masai-website/Vijay_Shekhar_Sharma_Paytm_96f52579b8.jpg"
+          alt=""
+        />
+        <div>
+          <h3>Vijay Shekhar Sharma</h3>
+          <h4>Founder & CEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/paytm_rect_06df45a24f.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="Kurnal Shah">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/Rectangle_427_637d69bb57.png"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Kurnal Shah</h3>
+          <h4>Founder</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/cred_0a47d7b4f8.png"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="Amrish Rau">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/amrish_rau_pine_labs_144e5e587c.jpg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Amrish Rau</h3>
+          <h4>FCEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/pine_labs_0aa2407434.png"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="Sampad Swain">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/Sampad_swain_Instamojo_f12bf6341e.jpg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Sampad Swain</h3>
+          <h4>Founder & CEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/instamojo_8763e704f7.png"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="Ankush Sachedeva">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/Ankush_Sachdeva_Sharechat_4e44dbbe6b.jpg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Ankush Sachedeva</h3>
+          <h4>Founder & CEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/sharechat_rect_73d95cd4e1.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="Bhanu Pratap Singh">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/bhanu_pratap_singh_sharechat_11fdd7b47a.jpg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Bhanu Pratap Singh</h3>
+          <h4>Founder & CTO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/sharechat_rect_73d95cd4e1.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="Farid Ahsan">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/farid_ahsan_sharechat_1251f28141.png"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Farhid Ahsan</h3>
+          <h4>Founder & CEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/sharechat_rect_73d95cd4e1.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="Amit Kumar Agarwal">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/Amit_Kumar_Agarwal_Nobroker_a8a279ad91.jpg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Amit Kumar Agarwal</h3>
+          <h4>Founder & CEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/nobroker_rect_28c9778c30.svg"
+            alt=""
+          />
+        </div>
+    </div>
+      <div id="Vijay Shekhar Sharma">
+        <img
+          src="https://cdn.masaischool.com/masai-website/Vijay_Shekhar_Sharma_Paytm_96f52579b8.jpg"
+          alt=""
+        />
+        <div>
+          <h3>Vijay Shekhar Sharma</h3>
+          <h4>Founder & CEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/paytm_rect_06df45a24f.svg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="Kurnal Shah">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/Rectangle_427_637d69bb57.png"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Kurnal Shah</h3>
+          <h4>Founder</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/cred_0a47d7b4f8.png"
+            alt=""
+          />
+        </div>
+      </div>
+      <div class="Amrish Rau">
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/amrish_rau_pine_labs_144e5e587c.jpg"
+            alt=""
+          />
+        </div>
+        <div>
+          <h3>Amrish Rau</h3>
+          <h4>FCEO</h4>
+        </div>
+        <div>
+          <img
+            src="https://cdn.masaischool.com/masai-website/pine_labs_0aa2407434.png"
+            alt=""
+          />
+        </div>
+        <div id="Vijay Shekhar Sharma">
+          <img
+            src="https://cdn.masaischool.com/masai-website/Vijay_Shekhar_Sharma_Paytm_96f52579b8.jpg"
+            alt=""
+          />
+          <div>
+            <h3>Vijay Shekhar Sharma</h3>
+            <h4>Founder & CEO</h4>
+          </div>
+          <div>
+            <img
+              src="https://cdn.masaischool.com/masai-website/paytm_rect_06df45a24f.svg"
+              alt=""
+            />
+          </div>
+        
+        <div id="Kurnal Shah">
+          <div>
+            <img
+              src="https://cdn.masaischool.com/masai-website/Rectangle_427_637d69bb57.png"
+              alt=""
+            />
+          </div>
+          <div>
+            <h3>Kurnal Shah</h3>
+            <h4>Founder</h4>
+          </div>
+          <div>
+            <img
+              src="https://cdn.masaischool.com/masai-website/cred_0a47d7b4f8.png"
+              alt=""
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
